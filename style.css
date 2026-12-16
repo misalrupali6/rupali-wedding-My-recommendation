@@ -1,24 +1,60 @@
-.floating-item {
+/* Romantic floating flower animation */
+.flower-particle {
     position: fixed;
-    bottom: -50px;
-    z-index: 9999;
+    top: -60px;
+    z-index: 99999;
     pointer-events: none;
-    animation: flowerFloat 8s linear forwards;
+    user-select: none;
+    animation: flowerFall linear forwards;
+    will-change: transform;
 }
 
-@keyframes flowerFloat {
+@keyframes flowerFall {
     0% {
-        transform: translateY(0) rotate(0deg) scale(.5);
+        transform: translate3d(0, -5vh, 0) rotate(0deg);
         opacity: 0;
     }
-
-    20% {
+    15% {
         opacity: 1;
-        transform: translateY(-20vh) rotate(60deg) scale(1);
     }
-
+    50% {
+        transform: translate3d(60px, 50vh, 0) rotate(180deg);
+        opacity: 1;
+    }
     100% {
-        transform: translateY(-110vh) rotate(360deg) scale(.8);
+        transform: translate3d(-40px, 110vh, 0) rotate(360deg);
         opacity: 0;
     }
+}
+
+/* Soft pink romantic background */
+body {
+    background: linear-gradient(
+        135deg,
+        #fff0f5,
+        #ffd6e7,
+        #fce4ec,
+        #f8bbd0
+    );
+    background-size: 300% 300%;
+    animation: pinkFlow 12s ease infinite;
+}
+
+@keyframes pinkFlow {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+/* Elegant invitation */
+.poster img {
+    border: 5px solid white;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(173, 20, 87, .25);
+}
+
+.events article {
+    background: rgba(255,255,255,.85);
+    border: 1px solid #f4b6cc;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(173,20,87,.12);
 }
