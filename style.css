@@ -1,34 +1,21 @@
-/* Romantic floating flower animation */
-.flower-particle {
-    position: fixed;
-    top: -60px;
-    z-index: 99999;
-    pointer-events: none;
-    user-select: none;
-    animation: flowerFall linear forwards;
-    will-change: transform;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-@keyframes flowerFall {
-    0% {
-        transform: translate3d(0, -5vh, 0) rotate(0deg);
-        opacity: 0;
-    }
-    15% {
-        opacity: 1;
-    }
-    50% {
-        transform: translate3d(60px, 50vh, 0) rotate(180deg);
-        opacity: 1;
-    }
-    100% {
-        transform: translate3d(-40px, 110vh, 0) rotate(360deg);
-        opacity: 0;
-    }
+html {
+    scroll-behavior: smooth;
 }
 
-/* Soft pink romantic background */
 body {
+    min-height: 100vh;
+    overflow-x: hidden;
+
+    font-family: Georgia, "Noto Serif Devanagari", serif;
+
+    color: #741b35;
+
     background: linear-gradient(
         135deg,
         #fff0f5,
@@ -36,38 +23,593 @@ body {
         #fce4ec,
         #f8bbd0
     );
+
     background-size: 300% 300%;
+
     animation: pinkFlow 12s ease infinite;
 }
 
 @keyframes pinkFlow {
-    0%, 100% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
+
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
 }
 
-/* Elegant invitation */
+
+/* Welcome screen */
+
+.welcome {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+.welcome-card {
+
+    width: 100%;
+    max-width: 480px;
+
+    padding: 55px 25px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.82);
+
+    border: 2px solid #e8a1bb;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 15px 45px rgba(116, 27, 53, 0.18);
+
+    animation: cardAppear 1.5s ease;
+
+}
+
+@keyframes cardAppear {
+
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+.ganesh {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.om {
+    font-size: 65px;
+    color: #b83262;
+    margin: 20px;
+}
+
+.badge {
+
+    display: inline-block;
+
+    padding: 10px 25px;
+
+    background: #f8d4e1;
+
+    border-radius: 30px;
+
+    margin: 15px;
+
+}
+
+.welcome-card h1 {
+
+    font-size: clamp(32px, 8vw, 48px);
+
+    margin: 20px 0;
+
+}
+
+.welcome-card h1 span,
+.main-header h1 span {
+    color: #d6336c;
+}
+
+.welcome-line {
+
+    width: 100px;
+    height: 2px;
+
+    background: #d6336c;
+
+    margin: 25px auto;
+
+}
+
+.welcome-text {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.welcome-footer {
+    margin-top: 25px;
+    font-size: 17px;
+}
+
+.loading-flower {
+
+    font-size: 35px;
+
+    margin-top: 25px;
+
+    color: #d6336c;
+
+    animation: flowerRotate 4s linear infinite;
+
+}
+
+@keyframes flowerRotate {
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* Invitation */
+
+.hidden {
+    display: none !important;
+}
+
+#invite {
+
+    width: 100%;
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 20px;
+
+}
+
+
+/* Header */
+
+.main-header {
+
+    text-align: center;
+
+    padding: 40px 10px;
+
+}
+
+.main-header > p {
+    font-size: 19px;
+}
+
+.header-flower {
+
+    font-size: 45px;
+
+    color: #d6336c;
+
+    margin: 15px;
+
+}
+
+.main-header h2 {
+
+    font-size: 38px;
+
+    margin: 10px;
+
+}
+
+.main-header h1 {
+
+    font-size: clamp(30px, 7vw, 45px);
+
+    margin: 15px;
+
+}
+
+.header-subtitle {
+    font-size: 17px;
+}
+
+
+/* Poster */
+
+.poster {
+
+    margin: 20px auto 40px;
+
+    text-align: center;
+
+}
+
 .poster img {
-    border: 5px solid white;
+
+    display: block;
+
+    width: 100%;
+    max-width: 550px;
+
+    height: auto;
+
+    margin: auto;
+
+    padding: 5px;
+
+    background: white;
+
+    border: 2px solid #e8a1bb;
+
     border-radius: 20px;
-    box-shadow: 0 12px 35px rgba(173, 20, 87, .25);
+
+    box-shadow:
+        0 12px 35px rgba(173, 20, 87, 0.25);
+
 }
 
-.events article {
-    background: rgba(255,255,255,.85);
-    border: 1px solid #f4b6cc;
-    border-radius: 18px;
-    box-shadow: 0 8px 25px rgba(173,20,87,.12);
+
+/* Events */
+
+.events {
+
+    text-align: center;
+
+    margin: 40px 0;
+
 }
+
+.kicker {
+
+    font-size: 13px;
+
+    letter-spacing: 3px;
+
+    color: #b83262;
+
+}
+
+.events h2,
+.venue h2 {
+
+    font-size: 30px;
+
+    margin: 15px 0 25px;
+
+}
+
+.event-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(200px, 1fr));
+
+    gap: 18px;
+
+}
+
+.event-card {
+
+    padding: 28px 15px;
+
+    background: rgba(255, 255, 255, 0.88);
+
+    border: 1px solid #f4b6cc;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 25px rgba(173, 20, 87, 0.12);
+
+    transition: transform 0.3s ease;
+
+}
+
+.event-card:hover {
+    transform: translateY(-7px);
+}
+
+.event-icon {
+
+    font-size: 40px;
+
+    color: #d6336c;
+
+    margin-bottom: 12px;
+
+}
+
+.event-card h3 {
+
+    font-size: 19px;
+
+    margin-bottom: 12px;
+
+}
+
+.event-card p {
+
+    margin-bottom: 10px;
+
+    font-size: 16px;
+
+}
+
+.event-card strong {
+    color: #a92352;
+}
+
+
+/* Venue */
+
+.venue {
+
+    text-align: center;
+
+    padding: 35px 20px;
+
+    margin: 35px 0;
+
+    background: rgba(255, 255, 255, 0.75);
+
+    border: 1px solid #f4b6cc;
+
+    border-radius: 20px;
+
+    line-height: 2;
+
+}
+
+.venue-icon {
+
+    font-size: 40px;
+
+    color: #d6336c;
+
+}
+
+.venue a {
+
+    display: inline-block;
+
+    margin-top: 20px;
+
+    padding: 11px 25px;
+
+    background: #a92352;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 30px;
+
+    transition: background 0.3s;
+
+}
+
+.venue a:hover {
+    background: #741b35;
+}
+
+
+/* Closing */
+
+.closing {
+
+    text-align: center;
+
+    padding: 40px 15px;
+
+    line-height: 2;
+
+}
+
+.closing-flower {
+
+    font-size: 45px;
+
+    color: #d6336c;
+
+    margin-bottom: 15px;
+
+}
+
+.closing h2 {
+
+    font-size: 23px;
+
+    margin-bottom: 15px;
+
+}
+
+.closing p {
+    font-size: 17px;
+}
+
+.family {
+    margin-top: 30px;
+}
+
+.family h3 {
+    color: #a92352;
+}
+
+
+/* Share */
+
+.share-section {
+
+    text-align: center;
+
+    margin: 25px 0 40px;
+
+}
+
+.share-section button {
+
+    padding: 15px 28px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: #a92352;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: transform 0.3s;
+
+}
+
+.share-section button:hover {
+    transform: scale(1.05);
+}
+
+
+/* Footer */
+
+footer {
+
+    text-align: center;
+
+    padding: 25px;
+
+    border-top: 1px solid #e8a1bb;
+
+    line-height: 2;
+
+}
+
+
+/* Reveal animation */
+
+.reveal {
+
+    opacity: 0;
+
+    transform: translateY(35px);
+
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
+
+}
+
+.reveal.show {
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+}
+
+
+/* Falling flowers */
 
 .flower-particle {
-    display: block;
-    visibility: visible;
-    opacity: 0;
+
     position: fixed;
+
     top: -60px;
+
     z-index: 99999;
+
     pointer-events: none;
-    animation-name: flowerFall;
-    animation-timing-function: linear;
-    animation-fill-mode: forwards;
+
+    user-select: none;
+
+    animation: flowerFall linear forwards;
+
+    will-change: transform;
+
+}
+
+@keyframes flowerFall {
+
+    0% {
+
+        transform:
+            translate3d(0, -5vh, 0)
+            rotate(0deg);
+
+        opacity: 0;
+
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    50% {
+
+        transform:
+            translate3d(60px, 50vh, 0)
+            rotate(180deg);
+
+        opacity: 1;
+
+    }
+
+    100% {
+
+        transform:
+            translate3d(-40px, 110vh, 0)
+            rotate(360deg);
+
+        opacity: 0;
+
+    }
+
+}
+
+
+/* Mobile responsive */
+
+@media (max-width: 600px) {
+
+    #invite {
+        padding: 12px;
+    }
+
+    .welcome-card {
+        padding: 40px 15px;
+    }
+
+    .main-header h2 {
+        font-size: 30px;
+    }
+
+    .event-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .closing h2 {
+        font-size: 21px;
+    }
+
 }
