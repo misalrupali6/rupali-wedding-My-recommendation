@@ -1,136 +1,24 @@
-/* Romantic Pink Background */
-body {
-    background: linear-gradient(
-        135deg,
-        #ffe4ef,
-        #ffd1e3,
-        #fff0f5,
-        #f8c8dc
-    );
-    background-size: 400% 400%;
-    animation: pinkBackground 12s ease infinite;
-    overflow-x: hidden;
-}
-
-@keyframes pinkBackground {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
-}
-
-/* Welcome screen */
-.welcome {
-    background: linear-gradient(135deg, #f8bbd0, #fce4ec, #f48fb1);
-}
-
-.welcome-card {
-    animation: cardAppear 1.5s ease both;
-    box-shadow: 0 10px 40px rgba(173, 20, 87, 0.2);
-}
-
-@keyframes cardAppear {
-    from {
-        opacity: 0;
-        transform: translateY(40px) scale(.9);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-    }
-}
-
-/* Invitation opening */
-#invite.opened {
-    animation: invitationOpen 1.2s ease both;
-}
-
-@keyframes invitationOpen {
-    from {
-        opacity: 0;
-        transform: scale(.94);
-    }
-    to {
-        opacity: 1;
-        transform: scale(1);
-    }
-}
-
-/* Poster animation */
-.poster img {
-    animation: posterReveal 1.5s ease both;
-    border: 5px solid #fff;
-    border-radius: 18px;
-    box-shadow: 0 10px 35px rgba(173, 20, 87, .25);
-}
-
-@keyframes posterReveal {
-    from {
-        opacity: 0;
-        transform: scale(.8) rotate(-2deg);
-    }
-    to {
-        opacity: 1;
-        transform: scale(1) rotate(0);
-    }
-}
-
-/* Section reveal */
-.reveal.show {
-    animation: sectionReveal 1.1s ease both;
-}
-
-@keyframes sectionReveal {
-    from {
-        opacity: 0;
-        transform: translateY(35px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-/* Floating hearts and petals */
 .floating-item {
     position: fixed;
-    bottom: -40px;
-    z-index: 999;
+    bottom: -50px;
+    z-index: 9999;
     pointer-events: none;
-    animation: floatUp linear forwards;
+    animation: flowerFloat 8s linear forwards;
 }
 
-@keyframes floatUp {
+@keyframes flowerFloat {
     0% {
-        transform: translateY(0) rotate(0deg);
+        transform: translateY(0) rotate(0deg) scale(.5);
         opacity: 0;
     }
-    15% { opacity: 1; }
+
+    20% {
+        opacity: 1;
+        transform: translateY(-20vh) rotate(60deg) scale(1);
+    }
+
     100% {
-        transform: translateY(-110vh) rotate(360deg);
+        transform: translateY(-110vh) rotate(360deg) scale(.8);
         opacity: 0;
     }
-}
-
-/* Event cards */
-.events article {
-    background: rgba(255, 255, 255, .8);
-    border: 1px solid #f8bbd0;
-    border-radius: 18px;
-    transition: transform .35s, box-shadow .35s;
-}
-
-.events article:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 12px 25px rgba(173, 20, 87, .2);
-}
-
-/* Buttons */
-button {
-    cursor: pointer;
-    transition: transform .3s, box-shadow .3s;
-}
-
-button:hover {
-    transform: scale(1.05);
-    box-shadow: 0 6px 20px rgba(173, 20, 87, .25);
 }
