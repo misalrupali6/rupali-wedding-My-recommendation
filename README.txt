@@ -1,28 +1,18 @@
 RUPALI & SURAJ - WEDDING INVITATION WEBSITE
+Includes the uploaded wedding-card image at images/wedding-invitation.webp.
 
-HOW TO USE
-1. Extract this ZIP file.
-2. Open index.html in a browser to preview.
-3. Edit index.html and replace:
-   - [आपली लग्नाची तारीख येथे भरा]
-   - [लग्नाची वेळ येथे भरा]
-   - [वराचे कुटुंब]
-   Add any family names or other details you want.
-4. Optional music: add your own MP3 file at:
-   music/wedding-music.mp3
-5. Optional photos: add files in the images folder and update index.html.
+Event details from the card:
+Sakharpuda: 31 December 2026, 2:00 PM
+Haldi: 31 December 2026, 6:00 PM
+Wedding: 1 January 2027, 7:15 PM
+Venue: Sai Lawns, Pathardi Road, Shevgaon, District Ahilyanagar, Maharashtra - 414502
+Inviting families: Samast Misal and Sonawane family.
 
-PUBLISH FREE USING GITHUB PAGES
-1. Open your GitHub repository.
-2. Upload all files and folders from this extracted folder.
-3. Ensure index.html is in the repository root.
-4. Go to Settings > Pages.
-5. Select "Deploy from a branch", branch "main", folder "/ (root)".
-6. Save and wait for deployment.
+To publish free:
+1. Extract ZIP.
+2. Upload the CONTENTS of this folder to the root of your GitHub repository.
+3. Ensure index.html is at the repository root.
+4. GitHub repository > Settings > Pages > Deploy from a branch > main > /(root) > Save.
+5. Add an MP3 you are allowed to use as music/wedding-music.mp3 for the optional music button.
 
-VENUE MAP
-The current map button searches for Sai Lawns, Shevgaon, Ahilyanagar.
-Verify the venue result before sharing the invitation.
-
-No paid hosting or backend is required. Google Fonts requires internet access;
-the page itself is static HTML/CSS/JavaScript.
+Verify the printed card and map location before sharing the public link.
