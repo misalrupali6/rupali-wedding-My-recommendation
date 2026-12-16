@@ -1,18 +1,20 @@
-RUPALI & SURAJ - WEDDING INVITATION WEBSITE
-Includes the uploaded wedding-card image at images/wedding-invitation.webp.
+RUPALI & SURAJ - FINAL INVITATION WEBSITE
+Includes your uploaded invitation image and the generated instrumental MP3.
 
-Event details from the card:
-Sakharpuda: 31 December 2026, 2:00 PM
-Haldi: 31 December 2026, 6:00 PM
-Wedding: 1 January 2027, 7:15 PM
-Venue: Sai Lawns, Pathardi Road, Shevgaon, District Ahilyanagar, Maharashtra - 414502
-Inviting families: Samast Misal and Sonawane family.
+Files:
+index.html, style.css, script.js
+images/wedding-invitation.webp
+music/wedding-music.mp3
 
-To publish free:
-1. Extract ZIP.
-2. Upload the CONTENTS of this folder to the root of your GitHub repository.
+Publish:
+1. Extract this ZIP.
+2. Upload all CONTENTS to the root of your GitHub repository (replace previous versions).
 3. Ensure index.html is at the repository root.
-4. GitHub repository > Settings > Pages > Deploy from a branch > main > /(root) > Save.
-5. Add an MP3 you are allowed to use as music/wedding-music.mp3 for the optional music button.
+4. GitHub Settings > Pages > Deploy from a branch > main > /(root) > Save.
 
-Verify the printed card and map location before sharing the public link.
+Music:
+The website attempts to start music when the guest clicks Open Invitation.
+Some browsers may still block playback; the guest can then press the Play Music button.
+The MP3 is included in this ZIP.
+
+Please verify the displayed dates, times and venue against your printed invitation before sharing.
