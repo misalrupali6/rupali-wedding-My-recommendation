@@ -1,27 +1,219 @@
 <!DOCTYPE html>
-<html lang="mr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#741b35"><title>रुपाली ♥ सूरज | शुभविवाह</title><link rel="stylesheet" href="style.css"></head>
-<body><main>
-<section class="welcome" id="welcome"><div class="welcome-card">
-<p>॥ श्री गणेशाय नमः ॥</p><div class="om">ॐ</div><span class="badge">सस्नेह निमंत्रण</span>
-<h1>रुपाली <i>♥</i> सूरज</h1><p>दोन मनं · एक सुंदर नातं · आयुष्यभराची साथ</p>
-<button id="openBtn">आमंत्रण उघडा ✧</button><small>आमंत्रण उघडण्यासाठी क्लिक करा</small>
-</div></section>
-<section id="invite" class="hidden">
-<header class="reveal"><p>॥ श्री गणेशाय नमः ॥</p><h2>शुभविवाह</h2><span>रुपाली ♥ सूरज</span></header>
-<div class="poster reveal"><img src="./wedding-invitation.webp" alt="रुपाली आणि सूरज यांची लग्नपत्रिका"></div>
-<section class="events reveal"><p class="kicker">SAVE THE DATES</p><h3>मंगलमय सोहळे</h3><div class="grid">
-<article><b>♧</b><h4>साखरपुडा समारंभ</h4><p>३१ डिसेंबर २०२६</p><strong>दुपारी २:०० वा.</strong></article>
-<article><b>❀</b><h4>हळदी समारंभ</h4><p>३१ डिसेंबर २०२६</p><strong>सायंकाळी ६:०० वा.</strong></article>
-<article><b>♢</b><h4>शुभविवाह</h4><p>१ जानेवारी २०२७</p><strong>सायंकाळी ७:१५ वा.</strong></article></div></section>
-<section class="venue reveal"><p class="kicker">WEDDING VENUE</p><h3>विवाह स्थळ</h3><p>साई लॉन्स, पाथर्डी रोड, शेवगाव,<br>जिल्हा अहिल्यानगर, महाराष्ट्र – ४१४५०२</p>
-<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sai+Lawns+Pathardi+Road+Shevgaon+Ahilyanagar">Google Maps वर स्थळ पहा ↗</a></section>
-<section class="closing reveal"><p>आपली उपस्थिती आणि शुभाशीर्वाद<br>आमच्यासाठी अनमोल ठरतील!</p><div>निमंत्रक<br><strong>समस्त मिसाळ व सोनवणे परिवार</strong></div></section>
-<div class="actions"><button id="musicBtn">♫ संगीत सुरू करा</button><button id="shareBtn">WhatsApp वर पाठवा ↗</button></div>
+<html lang="mr">
 
- <audio id="music" loop preload="auto">
-    <source src="./sahilmadan-wedding-invitation-421393.mp3" type="audio/mpeg">
-</audio>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#741b35">
 
-<footer>रुपाली ♥ सूरज · शुभमंगल सावधान</footer>
-</section></main><script src="script.js"></script></body></html>
+    <title>रुपाली ♥ सूरज | शुभविवाह</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+
+        <!-- Welcome Screen -->
+        <section class="welcome" id="welcome">
+
+            <div class="welcome-card">
+
+                <p class="ganesh">॥ श्री गणेशाय नमः ॥</p>
+
+                <div class="om">ॐ</div>
+
+                <span class="badge">सस्नेह निमंत्रण</span>
+
+                <h1>
+                    रुपाली <span>♥</span> सूरज
+                </h1>
+
+                <div class="welcome-line"></div>
+
+                <p class="welcome-text">
+                    दोन मनं · एक सुंदर नातं · आयुष्यभराची साथ
+                </p>
+
+                <p class="welcome-footer">
+                    आपणांस आग्रहाचे निमंत्रण
+                </p>
+
+                <div class="loading-flower">❀</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Main Invitation -->
+        <section id="invite" class="hidden">
+
+            <header class="main-header reveal">
+
+                <p>॥ श्री गणेशाय नमः ॥</p>
+
+                <div class="header-flower">❀</div>
+
+                <h2>शुभविवाह</h2>
+
+                <h1>रुपाली <span>♥</span> सूरज</h1>
+
+                <p class="header-subtitle">
+                    नव्या आयुष्याची सुंदर सुरुवात
+                </p>
+
+            </header>
+
+
+            <!-- Invitation Poster -->
+            <section class="poster reveal">
+
+                <img
+                    src="./wedding-invitation.webp"
+                    alt="रुपाली आणि सूरज यांची लग्नपत्रिका">
+
+            </section>
+
+
+            <!-- Events -->
+            <section class="events reveal">
+
+                <p class="kicker">SAVE THE DATES</p>
+
+                <h2>मंगलमय सोहळे</h2>
+
+                <div class="event-grid">
+
+                    <article class="event-card">
+
+                        <div class="event-icon">♧</div>
+
+                        <h3>साखरपुडा समारंभ</h3>
+
+                        <p>३१ डिसेंबर २०२६</p>
+
+                        <strong>दुपारी २:०० वा.</strong>
+
+                    </article>
+
+
+                    <article class="event-card">
+
+                        <div class="event-icon">❀</div>
+
+                        <h3>हळदी समारंभ</h3>
+
+                        <p>३१ डिसेंबर २०२६</p>
+
+                        <strong>सायंकाळी ६:०० वा.</strong>
+
+                    </article>
+
+
+                    <article class="event-card">
+
+                        <div class="event-icon">♢</div>
+
+                        <h3>शुभविवाह</h3>
+
+                        <p>१ जानेवारी २०२७</p>
+
+                        <strong>सायंकाळी ७:१५ वा.</strong>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- Venue -->
+            <section class="venue reveal">
+
+                <p class="kicker">WEDDING VENUE</p>
+
+                <div class="venue-icon">⌖</div>
+
+                <h2>विवाह स्थळ</h2>
+
+                <p>
+                    साई लॉन्स, पाथर्डी रोड,<br>
+                    शेवगाव, जिल्हा अहिल्यानगर,<br>
+                    महाराष्ट्र – ४१४५०२
+                </p>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Sai+Lawns+Pathardi+Road+Shevgaon+Ahilyanagar"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                    Google Maps वर स्थळ पहा ↗
+
+                </a>
+
+            </section>
+
+
+            <!-- Family Message -->
+            <section class="closing reveal">
+
+                <div class="closing-flower">❀</div>
+
+                <h2>आपली उपस्थिती हीच आमच्यासाठी अनमोल भेट!</h2>
+
+                <p>
+                    आपल्या शुभाशीर्वादाने आमच्या नव्या आयुष्याची
+                    सुरुवात अधिक मंगलमय होईल.
+                </p>
+
+                <div class="family">
+
+                    <span>निमंत्रक</span>
+
+                    <h3>समस्त मिसाळ व सोनवणे परिवार</h3>
+
+                </div>
+
+            </section>
+
+
+            <!-- WhatsApp Share -->
+            <section class="share-section reveal">
+
+                <button id="shareBtn">
+
+                    WhatsApp वर निमंत्रण पाठवा ↗
+
+                </button>
+
+            </section>
+
+
+            <!-- Background Music -->
+            <audio id="music" loop preload="auto">
+
+                <source
+                    src="./sahilmadan-wedding-invitation-421393.mp3"
+                    type="audio/mpeg">
+
+            </audio>
+
+
+            <footer>
+
+                रुपाली ♥ सूरज
+
+                <p>शुभमंगल सावधान</p>
+
+            </footer>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
