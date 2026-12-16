@@ -1,14 +1,61 @@
-💌 Wedding Invitation 💌
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7b1834">
+  <meta name="description" content="Rupali and Suraj wedding invitation">
+  <title>Rupali & Suraj | Wedding Invitation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petals" aria-hidden="true"></div>
+  <main>
+    <section class="intro" id="intro">
+      <div class="intro-card">
+        <div class="top-ornament">❀</div>
+        <p class="eyebrow">A BEAUTIFUL BEGINNING</p>
+        <h1>Rupali <span> & </span> Suraj</h1>
+        <p class="intro-line">Two hearts · One journey · Forever</p>
+        <button class="primary-btn" id="openBtn">Open Our Invitation <span>♡</span></button>
+        <p class="tap-note">Tap to open</p>
+      </div>
+    </section>
 
-❤️ Rupali & Suraj ❤️
+    <section class="invitation hidden" id="invitation">
+      <div class="card">
+        <p class="eyebrow">॥ श्री गणेशाय नमः ॥</p>
+        <div class="floral">✿ ❀ ✿</div>
+        <p class="invite-label">सस्नेह निमंत्रण</p>
+        <h2>Rupali <span>&</span> Suraj</h2>
+        <p class="marathi">
+          आमच्या आयुष्यातील एका सुंदर नव्या प्रवासाची सुरुवात होत आहे.
+          या मंगलप्रसंगी आपण सहकुटुंब उपस्थित राहून वधू-वरांना शुभाशीर्वाद द्यावेत,
+          ही नम्र विनंती.
+        </p>
 
-We cordially invite you to celebrate our special day.
+        <div class="divider"><span>✦</span></div>
+        <p class="event-title">Wedding Ceremony</p>
+        <div class="details">
+          <p><strong>दिनांक</strong><br><span>[आपली लग्नाची तारीख येथे भरा]</span></p>
+          <p><strong>वेळ</strong><br><span>[लग्नाची वेळ येथे भरा]</span></p>
+          <p><strong>स्थळ</strong><br><span>Sai Lawns, Shevgaon, Ahilyanagar</span></p>
+        </div>
 
-Please click below to view our wedding invitation.
+        <a class="map-btn" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/search/?api=1&query=Sai+Lawns+Shevgaon+Ahilyanagar">
+          Open Venue in Google Maps ↗
+        </a>
 
-🔗 [PASTE YOUR INVITATION LINK]
-
-Your presence and blessings mean a lot to us.
-
-With Love,
-Rupali & Suraj
+        <div class="footer-names">आपले स्नेहांकित<br><strong>मिसाळ व परिवार</strong> &nbsp; | &nbsp; <strong>[वराचे कुटुंब]</strong></div>
+        <div class="floral bottom">✿ ❀ ✿</div>
+      </div>
+      <button class="music-btn" id="musicBtn" aria-label="Play or pause music">♫ Play music</button>
+      <audio id="weddingMusic" loop>
+        <source src="music/wedding-music.mp3" type="audio/mpeg">
+      </audio>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
